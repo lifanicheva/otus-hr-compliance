@@ -1,0 +1,9 @@
+{
+  "company_name":"ООО «Демо-компания»",
+  "year":2026,
+  "domestic_daily_rub":"1100",
+  "domestic_tax_free_daily_rub":"700",
+  "statutory_vacation_days":28,
+  "mrot_rub":"27093",
+  "annual_caps_rub":{"2024":"2225000","2025":"2759000"}
+}

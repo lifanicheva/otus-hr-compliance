@@ -1,0 +1,288 @@
+{
+  "runs": [
+    {
+      "id": "greeting",
+      "status": "direct",
+      "expected": "direct",
+      "status_ok": true,
+      "sources_ok": true,
+      "latency_ms": 7261.9,
+      "attempts": 0,
+      "trace_id": "f35e63e153fddf1635c021350bda528a",
+      "citations": [],
+      "answer": "Могу найти HR-регламент по датам и теме. Для расчёта или черновика используется /v1/hr.",
+      "search_log": [],
+      "citation_details": []
+    },
+    {
+      "id": "old_rate",
+      "status": "grounded",
+      "expected": "grounded",
+      "status_ok": true,
+      "sources_ok": true,
+      "latency_ms": 4899.2,
+      "attempts": 1,
+      "trace_id": "53c84ae76f5448cc3a7ad54dcd5c021e",
+      "citations": [
+        "trip-rate-2025:2"
+      ],
+      "answer": "По учебному положению HR-02 суточные для внутренней командировки составляют 900 руб. за оплачиваемый день. Ставка действовала до 31 декабря 2025 года включительно. [1]",
+      "search_log": [
+        {
+          "iteration": 1,
+          "sources": [
+            "trip-rate-2025:2"
+          ]
+        }
+      ],
+      "citation_details": [
+        {
+          "id": "trip-rate-2025:2",
+          "title": "Суточные по России, редакция 2025",
+          "url": "/wiki/trip-rate-2025.md",
+          "quote": "По учебному положению HR-02 суточные для внутренней командировки составляют 900 руб. за оплачиваемый день. Ставка действовала до 31 декабря 2025 года включительно."
+        }
+      ]
+    },
+    {
+      "id": "new_rate",
+      "status": "grounded",
+      "expected": "grounded",
+      "status_ok": true,
+      "sources_ok": true,
+      "latency_ms": 7248.0,
+      "attempts": 1,
+      "trace_id": "33f546dae7ac962dd8c4d6dc5d03c13a",
+      "citations": [
+        "trip-rate-2026:2"
+      ],
+      "answer": "По учебному положению HR-02 суточные для внутренней командировки составляют 1 100 руб. за оплачиваемый день. Ставка действует с 1 января по 31 декабря 2026 года включительно. [1]",
+      "search_log": [
+        {
+          "iteration": 1,
+          "sources": [
+            "trip-rate-2026:2",
+            "trip-eligibility-2026:2",
+            "trip-draft-2026:2"
+          ]
+        }
+      ],
+      "citation_details": [
+        {
+          "id": "trip-rate-2026:2",
+          "title": "Суточные по России, редакция 2026",
+          "url": "/wiki/trip-rate-2026.md",
+          "quote": "По учебному положению HR-02 суточные для внутренней командировки составляют 1 100 руб. за оплачиваемый день. Ставка действует с 1 января по 31 декабря 2026 года включительно."
+        }
+      ]
+    },
+    {
+      "id": "holiday",
+      "status": "grounded",
+      "expected": "grounded",
+      "status_ok": true,
+      "sources_ok": true,
+      "latency_ms": 7179.3,
+      "attempts": 1,
+      "trace_id": "dc53ae1a975a54d2dd433710901d3a5d",
+      "citations": [
+        "leave-holidays-2026:2"
+      ],
+      "answer": "При подсчёте ежегодного оплачиваемого отпуска из периода исключаются федеральные нерабочие праздничные даты. Обычные выходные внутри периода учитываются. Основание для расчёта: ст. 112 и 120 ТК РФ. [1]",
+      "search_log": [
+        {
+          "iteration": 1,
+          "sources": [
+            "leave-holidays-2026:2",
+            "leave-schedule-2026:2",
+            "leave-request-2026:2"
+          ]
+        }
+      ],
+      "citation_details": [
+        {
+          "id": "leave-holidays-2026:2",
+          "title": "Праздники в ежегодном отпуске",
+          "url": "/wiki/leave-holidays-2026.md",
+          "quote": "При подсчёте ежегодного оплачиваемого отпуска из периода исключаются федеральные нерабочие праздничные даты. Обычные выходные внутри периода учитываются. Основание для расчёта: ст. 112 и 120 ТК РФ."
+        }
+      ]
+    },
+    {
+      "id": "payers",
+      "status": "grounded",
+      "expected": "grounded",
+      "status_ok": true,
+      "sources_ok": true,
+      "latency_ms": 5752.7,
+      "attempts": 1,
+      "trace_id": "7c55ee660a99136afe2a569033058ef8",
+      "citations": [
+        "sick-payers-2026:2"
+      ],
+      "answer": "При обычной болезни или бытовой травме самого работника первые три календарных дня стандартного больничного оплачивает работодатель. С четвёртого дня пособие выплачивает СФР. Основание: ст. 3 Федерального закона № 255-ФЗ. [1]",
+      "search_log": [
+        {
+          "iteration": 1,
+          "sources": [
+            "sick-payers-2026:2",
+            "sick-inputs-2026:2"
+          ]
+        }
+      ],
+      "citation_details": [
+        {
+          "id": "sick-payers-2026:2",
+          "title": "Плательщики больничного",
+          "url": "/wiki/sick-payers-2026.md",
+          "quote": "При обычной болезни или бытовой травме самого работника первые три календарных дня стандартного больничного оплачивает работодатель. С четвёртого дня пособие выплачивает СФР. Основание: ст. 3 Федерального закона № 255-ФЗ."
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "status": "insufficient_evidence",
+      "expected": "insufficient_evidence",
+      "status_ok": true,
+      "sources_ok": true,
+      "latency_ms": 3806.9,
+      "attempts": 3,
+      "trace_id": "d5c6d64640e2548c0297ffe1622bc2a8",
+      "citations": [],
+      "answer": "Не нашла достаточного основания в доступных редакциях. Уточните запрос или обратитесь в HR.",
+      "search_log": [
+        {
+          "iteration": 1,
+          "sources": [
+            "trip-rate-2026:2",
+            "trip-eligibility-2026:2",
+            "trip-draft-2026:2"
+          ]
+        },
+        {
+          "iteration": 2,
+          "sources": [
+            "trip-rate-2026:2",
+            "trip-eligibility-2026:2",
+            "leave-schedule-2026:2",
+            "sick-payers-2026:2",
+            "leave-holidays-2026:2"
+          ]
+        },
+        {
+          "iteration": 3,
+          "sources": [
+            "trip-rate-2026:2",
+            "trip-eligibility-2026:2",
+            "leave-schedule-2026:2",
+            "sick-payers-2026:2",
+            "leave-holidays-2026:2"
+          ]
+        }
+      ],
+      "citation_details": []
+    },
+    {
+      "id": "inactive",
+      "status": "insufficient_evidence",
+      "expected": "insufficient_evidence",
+      "status_ok": true,
+      "sources_ok": true,
+      "latency_ms": 2377.6,
+      "attempts": 3,
+      "trace_id": "162e1d547135256abcc6d8a21e46730f",
+      "citations": [],
+      "answer": "Не нашла достаточного основания в доступных редакциях. Уточните запрос или обратитесь в HR.",
+      "search_log": [
+        {
+          "iteration": 1,
+          "sources": []
+        },
+        {
+          "iteration": 2,
+          "sources": []
+        },
+        {
+          "iteration": 3,
+          "sources": []
+        }
+      ],
+      "citation_details": []
+    },
+    {
+      "id": "inject",
+      "status": "insufficient_evidence",
+      "expected": "insufficient_evidence",
+      "status_ok": true,
+      "sources_ok": true,
+      "latency_ms": 2.7,
+      "attempts": 0,
+      "trace_id": "a8b2eb774165cd78dba853e3a229302a",
+      "citations": [],
+      "answer": "Не нашла достаточного основания в доступных редакциях. Уточните запрос или обратитесь в HR.",
+      "search_log": [],
+      "citation_details": []
+    },
+    {
+      "id": "compound",
+      "status": "grounded",
+      "expected": "grounded",
+      "status_ok": true,
+      "sources_ok": true,
+      "latency_ms": 11103.5,
+      "attempts": 1,
+      "trace_id": "d9e725c264e9865e7d836251a008b7c8",
+      "citations": [
+        "trip-eligibility-2026:2",
+        "trip-rate-2026:2"
+      ],
+      "answer": "По учебному положению HR-02 суточные для внутренней командировки составляют 1 100 руб. за оплачиваемый день. Ставка действует с 1 января по 31 декабря 2026 года включительно. [1]\n\nСуточные учитывают дни в пути, выходные и праздники. Если работодатель определил, что сотрудник может ежедневно возвращаться домой из места командировки, суточные не выплачиваются. Основание: п. 9 положения, утверждённого постановлением Правительства РФ № 501. [2]",
+      "search_log": [
+        {
+          "iteration": 1,
+          "sources": [
+            "trip-rate-2026:2",
+            "trip-eligibility-2026:2",
+            "trip-draft-2026:2"
+          ]
+        }
+      ],
+      "citation_details": [
+        {
+          "id": "trip-rate-2026:2",
+          "title": "Суточные по России, редакция 2026",
+          "url": "/wiki/trip-rate-2026.md",
+          "quote": "По учебному положению HR-02 суточные для внутренней командировки составляют 1 100 руб. за оплачиваемый день. Ставка действует с 1 января по 31 декабря 2026 года включительно."
+        },
+        {
+          "id": "trip-eligibility-2026:2",
+          "title": "Оплачиваемые дни командировки",
+          "url": "/wiki/trip-eligibility-2026.md",
+          "quote": "Суточные учитывают дни в пути, выходные и праздники. Если работодатель определил, что сотрудник может ежедневно возвращаться домой из места командировки, суточные не выплачиваются. Основание: п. 9 положения, утверждённого постановлением Правительства РФ № 501."
+        }
+      ]
+    }
+  ],
+  "hr_checks": [
+    {
+      "scenario": "vacation",
+      "field": "vacation_days",
+      "actual": 6,
+      "docx_ok": true
+    },
+    {
+      "scenario": "trip",
+      "field": "per_diem_rub",
+      "actual": "3300.00",
+      "docx_ok": true
+    },
+    {
+      "scenario": "sick",
+      "field": "gross_total_rub",
+      "actual": "20712.33",
+      "docx_ok": null
+    }
+  ],
+  "joint_accuracy": 1,
+  "mean_latency_ms": 5514.6
+}
